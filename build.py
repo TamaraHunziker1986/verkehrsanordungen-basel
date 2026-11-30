@@ -324,9 +324,12 @@ def main():
     rows.sort(key=lambda r: r[0], reverse=True)
     latest = dt.date.fromisoformat(rows[0][0])
     stand = f"Kantonsblatt vom {DE_WD[latest.weekday()]}, {latest.day}. {DE_MO[latest.month - 1]} {latest.year}"
+    from zoneinfo import ZoneInfo
+    now = dt.datetime.now(ZoneInfo("Europe/Zurich"))
+    checked = f"{DE_WD[now.weekday()]}, {now.day}. {DE_MO[now.month - 1]} {now.year}, {now:%H.%M} Uhr"
     tpl = (ROOT / "template.html").read_text(encoding="utf-8")
     out = (tpl.replace("/*DATA*/", json.dumps(rows, ensure_ascii=False).replace("</", "<\\/"))
-              .replace("/*STAND*/", stand).replace("/*SINCE*/", since))
+              .replace("/*STAND*/", stand).replace("/*CHECKED*/", checked).replace("/*SINCE*/", since))
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "index.html").write_text(out, encoding="utf-8")
     (ROOT / "docs" / "data.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -78,7 +78,7 @@ footer p{max-width:80ch}
   <p class="org">Gewerbeverband Basel-Stadt · Politik</p>
   <h1>Verkehrsanordnungen und Bauprojekte im Kantonsblatt Basel-Stadt</h1>
   <p class="lead" id="lead"></p>
-  <p class="srcline">Quelle: <a href="https://www.kantonsblatt.ch/" target="_blank" rel="noopener">Kantonsblatt Basel-Stadt</a>, Staatskanzlei des Kantons Basel-Stadt</p>
+  <p class="srcline">Quelle: <a href="https://www.kantonsblatt.ch/" target="_blank" rel="noopener">Kantonsblatt Basel-Stadt</a>, Staatskanzlei des Kantons Basel-Stadt. <span id="checked"></span></p>
   <div class="kpis" id="kpis"></div>
   <nav class="cats" id="cats" aria-label="Massnahmen"></nav>
  </div>
@@ -113,12 +113,13 @@ footer p{max-width:80ch}
   <p>Lücken in der Liste stammen aus dem Kantonsblatt selbst. Zwischen dem 11. Juni und dem 7. August 2026 hat es keine Verkehrsanordnungen veröffentlicht; das Open-Data-Archiv des Kantons (data.bs.ch, Datensatz 100352) zeigt für diese Zeit ebenfalls keine. Baupublikationen und Allmendgesuche nimmt das Kantonsblatt nach Ablauf der Einsprachefrist vom Netz. Abrufbar sind sie erst ab August 2026, ältere lassen sich nicht mehr nachholen. Seither bleibt jede erfasste Publikation auf dieser Seite, auch wenn sie im Kantonsblatt verschwindet.</p>
   <p>Die Meter- und Parkplatzangaben sind aus den Längenangaben der Anordnungen zusammengezählt und als Schätzung zu lesen (rund 5,5 m pro Parkplatz). Als neu zählt ein Blaue-Zone-Parkplatz nur, wenn vorher an dieser Stelle Parkieren verboten war (Parkverbot, Halteverbot, Zickzacklinie oder Sperrfläche). Wird ein Velo-, Motorrad-, Gebühren-, Carsharing- oder Behindertenparkfeld zur Blauen Zone, gilt das als Umwandlung und nicht als neuer Parkplatz. Widerrufene oder ersetzte Anordnungen sind bei den Parkplätzen nicht mitgezählt. Abschnitte unter 5 m (zum Beispiel Verlängerungen oder Kürzungen bestehender Felder um 1 bis 3 m) ergeben keinen ganzen Parkplatz und sind weder als aufgehoben noch als neu gezählt.</p>
   <p id="stand"></p>
-  <p>Die Seite wird jeden Mittwoch und Samstag automatisch mit der neuen Ausgabe des Kantonsblatts aktualisiert.</p>
+  <p>Die Seite schaut jeden Mittwoch und Samstag automatisch im Kantonsblatt nach. Enthält eine Ausgabe keine neue Verkehrsanordnung und kein verkehrsrelevantes Gesuch, bleibt die Liste gleich; das Datum «zuletzt nachgeschaut» zeigt, dass die Prüfung trotzdem gelaufen ist.</p>
  </div>
 </footer>
 <script>
 {
 const STAND = "/*STAND*/";
+const CHECKED = "/*CHECKED*/";
 const SINCE = "/*SINCE*/";
 const RAW = /*DATA*/;
 const KB = id => 'https://www.kantonsblatt.ch/#!/search/publications/detail/' + id;
@@ -297,7 +298,7 @@ const va = DATA.filter(e => e.va);
 const lost = va.reduce((a, e) => a + e.lost, 0), gain = va.reduce((a, e) => a + e.gain, 0), conv = va.reduce((a, e) => a + e.conv, 0);
 const latest = DATA[0].d;
 const latestN = DATA.filter(e => e.d === latest).length;
-$('lead').textContent = `Alle Verkehrsanordnungen seit ${dShort(SINCE)} und alle Bau- und Allmendgesuche, die Parkplätze, Strassenraum, Bäume oder Verkehr betreffen. Neueste Ausgabe: ${dLong(latest)} mit ${latestN} ${latestN === 1 ? 'Meldung' : 'Meldungen'}.`;
+$('lead').textContent = `Alle Verkehrsanordnungen seit ${dShort(SINCE)} und alle Bau- und Allmendgesuche, die Parkplätze, Strassenraum, Bäume oder Verkehr betreffen. Neueste erfasste Meldung: ${dLong(latest)} (${latestN} ${latestN === 1 ? 'Eintrag' : 'Einträge'}). Ausgaben ohne neue Verkehrsmeldung tauchen hier nicht auf.`;
 const streetsN = new Set(va.flatMap(e => e.streets)).size;
 const k = [
  [va.length, 'Verkehrsanordnungen'],
@@ -307,7 +308,8 @@ const k = [
  ['≈ ' + Math.round(gain / PP), `wirklich neue Parkplätze, wo vorher Parkverbot galt (${Math.round(gain)} m). Umwandlungen aus anderen Parkfeldern (${Math.round(conv)} m) sind nicht als neu gezählt.`]
 ];
 $('kpis').innerHTML = k.map(([v, l, c]) => `<div class="kpi ${c || ''}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
-$('stand').textContent = 'Stand der Daten: ' + STAND + '.';
+$('stand').textContent = 'Neueste erfasste Meldung: ' + STAND + '. Zuletzt im Kantonsblatt nachgeschaut: ' + CHECKED + '.';
+$('checked').textContent = 'Zuletzt nachgeschaut: ' + CHECKED + '.';
 $('cats').innerHTML = CATS.map(c => { const n = DATA.filter(e => e.cats.includes(c.k)).length; return n ? `<a href="#massnahme" data-cat="${c.k}">${sign(c.k)}${esc(c.n)} <b>${n}</b></a>` : ''; }).join('');
 $('cats').addEventListener('click', ev => { const a = ev.target.closest('a[data-cat]'); if (!a) return; ev.preventDefault(); view = 'massnahme'; $('q').value = ''; render(); const el = document.getElementById('c-' + a.dataset.cat); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); });
 
