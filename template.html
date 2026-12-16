@@ -61,6 +61,14 @@ ul.ms .old{color:var(--mut)}
 .pill{font-size:12.5px;font-weight:600;padding:1px 8px;border-radius:99px;white-space:nowrap}
 .p-va{background:var(--blue);color:#fff}.p-bp{background:var(--yel);color:#222}.p-t{background:var(--red);color:#fff}
 .loss{font-size:14px;color:var(--red);font-weight:700}.pk{font-size:13.5px;color:var(--mut)}
+details.biz{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:light-dark(#fafbfd,#1a1744)}
+details.biz summary{cursor:pointer;font-size:14.5px;color:var(--blue2);list-style-position:outside}
+details.biz summary span{display:block;font-size:13px;color:var(--mut)}
+details.biz h4{margin:10px 0 4px;font-size:13.5px;color:var(--ink)}
+details.biz ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px}
+details.biz li{display:flex;justify-content:space-between;gap:10px;font-size:14px;border-bottom:1px dotted var(--line);padding:2px 0}
+details.biz .bd{color:var(--mut);font-size:13px;text-align:right;white-space:nowrap}
+.bizno{margin:0;font-size:13.5px;color:var(--mut)}
 .loss.gain{color:light-dark(#1d7f3a,#81c185)}
 .quelle{margin:auto 0 0;padding-top:8px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}.quelle a{color:var(--blue2);font-weight:700}
 .srcline{margin:14px 0 0;font-size:14px;color:#c9e1f6}.srcline a{color:#fff}
@@ -112,6 +120,7 @@ footer p{max-width:80ch}
   <p>Quelle: Kantonsblatt Basel-Stadt (kantonsblatt.ch), Rubriken «Verkehrsanordnung», «Weitere verkehrspolizeiliche Bekanntmachung», «Strassenbau», «Baupublikationen» und «Bau- und Nutzungsgesuch Allmend». Aufgeführt sind alle Gesuche auf Allmend (ohne Boulevard-Gastronomie) sowie Baupublikationen, die Parkplätze, Garagen, Strassenraum oder Verkehr betreffen. Baumfällungen erscheinen nur, wenn sie zu einem Verkehrs- oder Strassenprojekt gehören. Verwertungsverfügungen der Verkehrspolizei sind nicht aufgeführt. Rechtsverbindlich ist allein die Publikation im Kantonsblatt.</p>
   <p>Lücken in der Liste stammen aus dem Kantonsblatt selbst. Zwischen dem 11. Juni und dem 7. August 2026 hat es keine Verkehrsanordnungen veröffentlicht; das Open-Data-Archiv des Kantons (data.bs.ch, Datensatz 100352) zeigt für diese Zeit ebenfalls keine. Baupublikationen und Allmendgesuche nimmt das Kantonsblatt nach Ablauf der Einsprachefrist vom Netz. Abrufbar sind sie erst ab August 2026, ältere lassen sich nicht mehr nachholen. Seither bleibt jede erfasste Publikation auf dieser Seite, auch wenn sie im Kantonsblatt verschwindet.</p>
   <p>Die Meter- und Parkplatzangaben sind aus den Längenangaben der Anordnungen zusammengezählt und als Schätzung zu lesen (rund 5,5 m pro Parkplatz). Als neu zählt ein Blaue-Zone-Parkplatz nur, wenn vorher an dieser Stelle Parkieren verboten war (Parkverbot, Halteverbot, Zickzacklinie oder Sperrfläche). Wird ein Velo-, Motorrad-, Gebühren-, Carsharing- oder Behindertenparkfeld zur Blauen Zone, gilt das als Umwandlung und nicht als neuer Parkplatz. Widerrufene oder ersetzte Anordnungen sind bei den Parkplätzen nicht mitgezählt. Abschnitte unter 5 m (zum Beispiel Verlängerungen oder Kürzungen bestehender Felder um 1 bis 3 m) ergeben keinen ganzen Parkplatz und sind weder als aufgehoben noch als neu gezählt.</p>
+  <p>Betriebe im Umkreis von 100 m: Grundlage sind die Einträge in OpenStreetMap (Restaurants, Cafés, Bars, Läden, Handwerk, Büros, Praxen, Hotels; © OpenStreetMap-Mitwirkende, ODbL) und die amtlichen Gebäudeadressen von geo.admin.ch. Gemessen wird ab der Liegenschaft, die in der Anordnung genannt ist; fehlt eine Hausnummer, ab der Kreuzung, dem genannten Abschnitt oder der ganzen Strasse. OpenStreetMap ist nicht vollständig: Betriebe ohne Eintrag fehlen, geschlossene können noch aufgeführt sein. Die Liste ist ein Hinweis, keine abschliessende Aufzählung.</p>
   <p id="stand"></p>
   <p>Die Seite schaut jeden Mittwoch und Samstag automatisch im Kantonsblatt nach. Enthält eine Ausgabe keine neue Verkehrsanordnung und kein verkehrsrelevantes Gesuch, bleibt die Liste gleich; das Datum «zuletzt nachgeschaut» zeigt, dass die Prüfung trotzdem gelaufen ist.</p>
  </div>
@@ -218,7 +227,7 @@ const parseItems = m => m.split(/\n\s*-\s*|^\s*-\s*/).map(t => t.trim()).filter(
 });
 
 const LABEL = {VE40:'Verkehrsanordnung', VE50:'Verkehrspolizei', VE10:'Strassenbau', BP10:'Baupublikation', BP20:'Allmend'};
-const DATA = RAW.map(([d, r, t, s, typ, g, m, id, nr]) => {
+const DATA = RAW.map(([d, r, t, s, typ, g, m, id, nr, biz, ort]) => {
  const va = r === 'VE40';
  const items = va ? parseItems(m) : [{ loc: '', neu: m, old: '', lost: 0, gain: 0, conv: 0 }];
  const neuText = items.map(i => i.neu).join('\n') + (va ? '' : '\n' + t);
@@ -229,11 +238,22 @@ const DATA = RAW.map(([d, r, t, s, typ, g, m, id, nr]) => {
  const streets = s.split(/,\s*/).map(x => x.replace(/\s*\((Riehen|Bettingen)\)/, '').trim()).filter(Boolean);
  const rev = /widerruf|wird wie folgt ersetzt|und wie folgt ersetzt/i.test(m + ' ' + g);
  const sum = k => rev ? 0 : items.reduce((a, i) => a + (i[k] || 0), 0);
- return { d, r, nr, va, t, streets, g, items, id, cats, gem, rev, lost: sum('lost'), gain: sum('gain'), conv: sum('conv'), adj: sum('adj'), hay: (t + ' ' + s + ' ' + g + ' ' + m).toLowerCase() };
+ biz = Array.isArray(biz) ? biz : [];
+ return { d, r, nr, biz, ort: ort || '', va, t, streets, g, items, id, cats, gem, rev, lost: sum('lost'), gain: sum('gain'), conv: sum('conv'), adj: sum('adj'), hay: (t + ' ' + s + ' ' + g + ' ' + m + ' ' + biz.map(b => b[0]).join(' ')).toLowerCase() };
 }).sort((a, b) => b.d.localeCompare(a.d));
 
 const PP = 5.5;
 const pp = m => { const n = Math.round(m / PP); return n < 1 ? 'weniger als ein Parkplatz' : 'etwa ' + n + (n === 1 ? ' Parkplatz' : ' Parkplätze'); };
+const BIZCAT = {G:'Gastronomie', U:'Hotels', L:'Läden', H:'Handwerk und Gewerbe', A:'Auto und Verkehr', D:'Dienstleistung und Büros', M:'Gesundheit'};
+const BIZORDER = ['G','L','H','A','D','M','U'];
+const bizBlock = e => {
+ if (!e.ort) return '';
+ const where = e.ort.includes('ganze Strasse') ? ' entlang der ganzen Strasse' : e.ort.includes('Abschnitt') ? ' entlang des Abschnitts' : '';
+ if (!e.biz.length) return `<p class="bizno">Keine Betriebe im Umkreis von 100 m${where} erfasst.</p>`;
+ const counts = BIZORDER.map(k => [k, e.biz.filter(b => b[1] === k)]).filter(x => x[1].length);
+ const sum = counts.map(([k, l]) => `${l.length} ${BIZCAT[k]}`).join(', ');
+ return `<details class="biz"><summary><b>${e.biz.length} ${e.biz.length === 1 ? 'Betrieb' : 'Betriebe'}</b> im Umkreis von 100 m${where}<span>${esc(sum)}</span></summary>${counts.map(([k, l]) => `<h4>${BIZCAT[k]}</h4><ul>${l.map(b => `<li><span>${esc(b[0])}</span><span class="bd">${b[3] ? esc(b[3]) + ', ' : ''}${b[2]} m</span></li>`).join('')}</ul>`).join('')}</details>`;
+};
 const parkLine = e => {
  if (e.rev) return e.va && /Blaue Zone/.test(e.items.map(i => i.neu + i.old).join(' ')) ? '<span class="pk">Widerruf oder Ersatz einer früheren Anordnung, Parkplätze nicht gezählt</span>' : '';
  const out = [];
@@ -254,6 +274,7 @@ const card = e => {
   <ul class="ms">${shown.map(li).join('')}</ul>
   ${hidden.length ? `<details class="more"><summary>${hidden.length} weitere Punkte</summary><ul class="ms">${hidden.map(li).join('')}</ul></details>` : ''}
   ${parkLine(e)}
+  ${bizBlock(e)}
   <p class="quelle">Quelle: Kantonsblatt Basel-Stadt vom ${dShort(e.d)}${e.nr ? ', Meldung ' + esc(e.nr) : ''}. <a href="${KB(esc(e.id))}" target="_blank" rel="noopener">Im Kantonsblatt öffnen</a></p>
  </article>`;
 };

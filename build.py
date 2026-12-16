@@ -321,6 +321,14 @@ def main():
         merged.append(r)
     rows = merged
     rows = [fill_reason(r) for r in rows]
+    # Betriebe im Umkreis von 100 m (Felder 9 und 10)
+    import geo
+    old_rows = json.loads(old_file.read_text(encoding="utf-8")) if old_file.exists() else []
+    for r in rows:
+        del r[9:]
+        while len(r) < 9:
+            r.append("")
+    geo.enrich(rows, old_rows)
     rows.sort(key=lambda r: r[0], reverse=True)
     latest = dt.date.fromisoformat(rows[0][0])
     stand = f"Kantonsblatt vom {DE_WD[latest.weekday()]}, {latest.day}. {DE_MO[latest.month - 1]} {latest.year}"
