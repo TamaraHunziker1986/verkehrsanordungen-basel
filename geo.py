@@ -100,8 +100,31 @@ def load_pois():
 
 
 def norm(s):
-    s = s.lower().replace("str.", "strasse").replace("ß", "ss")
+    s = s.lower().replace("ß", "ss")
+    s = re.sub(r"str\b\.?", "strasse", s)
     return re.sub(r"[^a-z0-9äöüéèà]", "", s)
+
+
+def street_specs(s):
+    """«Paradieshofstrasse Wanderstr bis Reusstr, Wanderstrasse Ecke Paradieshofstr» ->
+    [(Strasse, von, bis)]. Klammerzusätze wie «(Nebenfahrbahn)» fallen weg."""
+    s = re.sub(r"\([^)]*\)", "", s)
+    out = []
+    for part in re.split(r",|\s-\s?|\s?-\s|\bund\b", s):
+        part = re.sub(r"\b(Riehen|Bettingen|Basel|Bereich|Rheinufer|Abschnitt|vis à vis|Höhe Hausnummern|Höhe|Nr\.?)\b", " ", part)
+        part = re.sub(r"\s+", " ", part).strip(" .")
+        if not part:
+            continue
+        m = re.match(r"^(.+?)\s+Ecke\s+(.+)$", part)
+        if m:
+            out.append((m.group(1).strip(), m.group(2).strip(), None))
+            continue
+        m = re.match(r"^(.+?(?:strasse|gasse|weg|ring|platz|allee|graben|rain|berg|vorstadt|steg|weglein|promenade|quai|brücke|anlage|matte|matten|loh))\s+(.+?)\s+bis\s+(.+)$", part, re.I)
+        if m:
+            out.append((m.group(1).strip(), m.group(2).strip(), m.group(3).strip()))
+            continue
+        out.append((re.sub(r"\s*\d.*$", "", part).strip(), None, None))
+    return [o for o in out if len(o[0]) > 3]
 
 
 def load_streets():
@@ -178,8 +201,22 @@ class Geocoder:
         except Exception as e:  # noqa: BLE001
             print(f"  Adresse nicht gefunden ({key}): {e}", file=sys.stderr)
             return None
-        self.cache[key] = res
+        if res:
+            self.cache[key] = res
         return res
+
+    def near(self, street, number, town):
+        """Hausnummer oder, falls es sie nicht gibt, die nächste auf derselben Strassenseite."""
+        p = self(street, number, town)
+        if p or not str(number).isdigit():
+            return p
+        n = int(number)
+        for d in (2, -2, 4, -4):
+            if n + d > 0:
+                p = self(street, n + d, town)
+                if p:
+                    return p
+        return None
 
 
 # ---------- Orte aus dem Text lesen ----------
@@ -189,7 +226,7 @@ LIEG = re.compile(r"Liegenschaft(?:en)?\s+(?P<str>[^,:]*?)\s*Nrn?\.\s*(?P<a>\d+[
 CROSS = re.compile(r"(?:Einmündung (?:in |)(?:den |die |das |)|Verzweigung |Höhe |Kreuzung (?:mit |)(?:der |dem |)|Ecke )"
                    r"(?P<x>[A-ZÄÖÜ][\w.\- ]+?(?:strasse|gasse|weg|ring|platz|allee|graben|rain|berg|vorstadt|steg|weglein|promenade|quai|brücke|matten))", re.I)
 BETWEEN = re.compile(r"(?:zwischen|Abschnitt)\s+(?:der |dem |)(?P<x>[A-ZÄÖÜ][\w.\- ]+?)\s+(?:und|bis)\s+(?:der |dem |zur |zum |)(?P<y>[A-ZÄÖÜ][\w.\- ]+?)(?=[\s:,(]|$)")
-ADDR_IN_TITLE = re.compile(r"([A-ZÄÖÜ][\w.\- ]*?[a-zäöü])\s+(\d+[a-z]?)(?=\s*(?:[,+/]|-\s*\D|$|\s+\d))")
+ADDR_IN_TITLE = re.compile(r"([A-ZÄÖÜ][\w.\- ]*?[a-zäöü])\s+(\d+[a-z]?)(?=\s*(?:[,+/]|-|$|\s+\d))")
 
 
 def town_of(rec):
@@ -202,7 +239,7 @@ def town_of(rec):
 
 
 def main_streets(rec):
-    return [re.sub(r"\s*\((Riehen|Bettingen)\)", "", x).strip() for x in rec[3].split(",") if x.strip()]
+    return [x[0] for x in street_specs(rec[3])]
 
 
 class Locator:
@@ -256,7 +293,7 @@ class Locator:
                     st = re.sub(r"^(Eck|der|den|dem)\s+", "", st).strip()
                     st = st if re.match(r"^[A-ZÄÖÜ]", st) and len(st) > 3 else main
                     for n in filter(None, (m.group("a"), m.group("b"))):
-                        p = self.geocode(st, n, town)
+                        p = self.geocode.near(st, n, town)
                         if p:
                             points.append(p)
                             found = True
@@ -284,27 +321,34 @@ class Locator:
                         lines += ls
                         kinds.add("ganze Strasse")
         else:
-            # Bau- und Allmendgesuche: Adressen aus dem Titel, sonst Strassenverlauf
+            # Bau- und Allmendgesuche: Adressen aus dem Titel, sonst Abschnitte oder Strassenverlauf
             tail = rec[2].split(":", 1)[-1]
+            tail = re.sub(r"\s+(?:vis à vis\s+)?Nr\.\s*(\d)", r" \1", tail)
+            tail = re.sub(r"\s+Rheinufer,?\s+Höhe Hausnummern\s+", " ", tail)
             for st, n in ADDR_IN_TITLE.findall(tail):
                 st = re.sub(r"^(Basel|Riehen|Bettingen)\s*,?\s*", "", st).strip()
-                p = self.geocode(st, n, town)
+                p = self.geocode.near(st, n, town)
                 if p:
                     points.append(p)
                     kinds.add("Adresse")
             if not points:
-                m = BETWEEN.search(tail + " " + text)
-                if m and main:
-                    sec = self.section(main, m.group("x"), m.group("y"))
-                    if sec:
-                        lines += sec
-                        kinds.add("Abschnitt")
-                if not lines:
-                    for st in mains:
-                        ls = self.street_lines(st)
-                        if ls:
-                            lines += ls
-                            kinds.add("ganze Strasse")
+                for st, a, b in street_specs(rec[3]):
+                    if a and b:
+                        sec = self.section(st, a, b)
+                        if sec:
+                            lines += sec
+                            kinds.add("Abschnitt")
+                            continue
+                    if a and not b:
+                        p = self.crossing(st, a)
+                        if p:
+                            points.append(p)
+                            kinds.add("Kreuzung")
+                            continue
+                    ls = self.street_lines(st)
+                    if ls:
+                        lines += ls
+                        kinds.add("ganze Strasse")
         order = ["Adresse", "Kreuzung", "Abschnitt", "ganze Strasse"]
         kind = ", ".join(k for k in order if k in kinds)
         return points, lines, kind
