@@ -261,39 +261,49 @@ def main():
     if old_file.exists():
         known = {r[7]: r for r in json.loads(old_file.read_text(encoding="utf-8")) if r[1] == "VE40"}
     rows = []
-    for sub in RUBRICS:
-        pubs = list_pubs(sub, since)
-        print(f"{sub}: {len(pubs)} Publikationen seit {since}")
-        for p in pubs:
-            meta = p["meta"]
-            if sub == "VE-BS40" and meta["id"] in known and meta["id"] not in CACHE:
-                rows.append(known[meta["id"]][:8] + [meta.get("publicationNumber", "")])
-                continue
-            try:
-                text = view_text(meta["id"])
-            except Exception as e:  # noqa: BLE001
-                print(f"  übersprungen {meta['id']}: {e}", file=sys.stderr)
-                continue
-            n_before = len(rows)
-            if sub == "VE-BS40":
-                rows.append(record_va(meta, text))
-            elif sub == "VE-BS50":
-                # Verwertungsverfügungen enthalten Personendaten und betreffen den Verkehr nicht
-                if re.search(r"Verwertung|Abholaufforderung", meta["title"]["de"] + text, re.I):
+    kb_ok = True
+    try:
+        for sub in RUBRICS:
+            pubs = list_pubs(sub, since)
+            print(f"{sub}: {len(pubs)} Publikationen seit {since}")
+            for p in pubs:
+                meta = p["meta"]
+                if sub == "VE-BS40" and meta["id"] in known and meta["id"] not in CACHE:
+                    rows.append(known[meta["id"]][:8] + [meta.get("publicationNumber", "")])
                     continue
-                r = record_bp(meta, text)
-                if not r[3]:
-                    r[3] = clean_streets([meta["title"]["de"].split(",")[0]], place_suffix(meta["title"]["de"]))
-                rows.append(r)
-            elif sub == "VE-BS10":
-                r = record_bp(meta, text)
-                if not r[3]:
-                    r[3] = clean_streets([meta["title"]["de"].split(",")[0]], place_suffix(meta["title"]["de"]))
-                rows.append(r)
-            elif keep_bp(meta, text):
-                rows.append(record_bp(meta, text))
-            if len(rows) > n_before:
-                rows[-1] = rows[-1][:8] + [meta.get("publicationNumber", "")]
+                try:
+                    text = view_text(meta["id"])
+                except Exception as e:  # noqa: BLE001
+                    print(f"  übersprungen {meta['id']}: {e}", file=sys.stderr)
+                    continue
+                n_before = len(rows)
+                if sub == "VE-BS40":
+                    rows.append(record_va(meta, text))
+                elif sub == "VE-BS50":
+                    # Verwertungsverfügungen enthalten Personendaten und betreffen den Verkehr nicht
+                    if re.search(r"Verwertung|Abholaufforderung", meta["title"]["de"] + text, re.I):
+                        continue
+                    r = record_bp(meta, text)
+                    if not r[3]:
+                        r[3] = clean_streets([meta["title"]["de"].split(",")[0]], place_suffix(meta["title"]["de"]))
+                    rows.append(r)
+                elif sub == "VE-BS10":
+                    r = record_bp(meta, text)
+                    if not r[3]:
+                        r[3] = clean_streets([meta["title"]["de"].split(",")[0]], place_suffix(meta["title"]["de"]))
+                    rows.append(r)
+                elif keep_bp(meta, text):
+                    rows.append(record_bp(meta, text))
+                if len(rows) > n_before:
+                    rows[-1] = rows[-1][:8] + [meta.get("publicationNumber", "")]
+    except OSError as e:
+        # Kantonsblatt nicht erreichbar: mit den Daten des letzten Laufs weiterarbeiten,
+        # damit wenigstens die Betriebe aktualisiert werden
+        if not old_file.exists():
+            raise
+        print(f"Kantonsblatt nicht erreichbar ({e}); Daten des letzten Laufs verwendet.")
+        rows = json.loads(old_file.read_text(encoding="utf-8"))
+        kb_ok = False
     CACHE_FILE.parent.mkdir(exist_ok=True)
     CACHE_FILE.write_text(json.dumps(CACHE, ensure_ascii=False), encoding="utf-8")
     if not rows:
@@ -335,6 +345,10 @@ def main():
     from zoneinfo import ZoneInfo
     now = dt.datetime.now(ZoneInfo("Europe/Zurich"))
     checked = f"{DE_WD[now.weekday()]}, {now.day}. {DE_MO[now.month - 1]} {now.year}, {now:%H.%M} Uhr"
+    if not kb_ok:
+        prev = (ROOT / "docs" / "index.html")
+        m = re.search(r'const CHECKED = "([^"]*)"', prev.read_text(encoding="utf-8")) if prev.exists() else None
+        checked = m.group(1) if m else checked
     tpl = (ROOT / "template.html").read_text(encoding="utf-8")
     out = (tpl.replace("/*DATA*/", json.dumps(rows, ensure_ascii=False).replace("</", "<\\/"))
               .replace("/*STAND*/", stand).replace("/*CHECKED*/", checked).replace("/*SINCE*/", since))
