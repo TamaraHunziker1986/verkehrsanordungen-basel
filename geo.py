@@ -18,7 +18,10 @@ RADIUS = 100  # Meter
 ROOT = Path(__file__).resolve().parent
 GEO_CACHE = ROOT / "cache" / "geo.json"
 UA = {"User-Agent": "verkehrsanordnungen-basel (GitHub Actions; Kontakt via GitHub TamaraHunziker1986)"}
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OSM_CACHE = ROOT / "cache" / "osm.json"
+OSM_MAX_AGE_DAYS = 7
 
 POI_QUERY = """[out:json][timeout:240];
 area["ISO3166-2"="CH-BS"]->.a;
@@ -385,15 +388,30 @@ def affected(pois, points, lines):
 def enrich(rows, old_rows):
     """Hängt an jeden Datensatz [Betriebe, Genauigkeit] an. Fällt zurück auf den letzten Lauf."""
     old = {r[7]: r[9:11] for r in old_rows if len(r) >= 11}
-    try:
-        pois = load_pois()
-        streets = load_streets()
-        print(f"OpenStreetMap: {len(pois)} Betriebe, {len(streets)} Strassennamen")
-    except Exception as e:  # noqa: BLE001
-        print(f"OpenStreetMap nicht erreichbar ({e}); Betriebe aus dem letzten Lauf übernommen.")
-        for r in rows:
-            r[9:] = old.get(r[7], [[], ""])
-        return
+    pois = streets = None
+    cached = json.loads(OSM_CACHE.read_text(encoding="utf-8")) if OSM_CACHE.exists() else None
+    age = (time.time() - cached["ts"]) / 86400 if cached else 999
+    if age < OSM_MAX_AGE_DAYS:
+        pois, streets = cached["pois"], cached["streets"]
+        print(f"OpenStreetMap aus Zwischenspeicher ({age:.1f} Tage alt)")
+    else:
+        try:
+            pois = load_pois()
+            streets = load_streets()
+            OSM_CACHE.parent.mkdir(exist_ok=True)
+            OSM_CACHE.write_text(json.dumps({"ts": time.time(), "pois": pois, "streets": {
+                k: [[[round(a, 5), round(b, 5)] for a, b in line] for line in v] for k, v in streets.items()}},
+                ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            print(f"OpenStreetMap neu geladen: {len(pois)} Betriebe, {len(streets)} Strassennamen")
+        except Exception as e:  # noqa: BLE001
+            if cached:
+                pois, streets = cached["pois"], cached["streets"]
+                print(f"OpenStreetMap nicht erreichbar ({e}); Zwischenspeicher vom letzten Mal verwendet.")
+            else:
+                print(f"OpenStreetMap nicht erreichbar ({e}); Betriebe aus dem letzten Lauf übernommen.")
+                for r in rows:
+                    r[9:] = old.get(r[7], [[], ""])
+                return
     geocode = Geocoder()
     loc = Locator(geocode, streets)
     for r in rows:
