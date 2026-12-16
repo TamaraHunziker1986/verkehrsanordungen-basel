@@ -2,8 +2,10 @@ name: Kantonsblatt aktualisieren
 
 on:
   schedule:
-    # Mittwoch und Samstag, 06:17 und 10:17 UTC (Kantonsblatt erscheint am Morgen)
-    - cron: "17 6,10 * * 3,6"
+    # Mittwoch und Samstag dreimal (06:17, 10:17, 15:17 Schweizer Winterzeit),
+    # Donnerstag und Sonntag früh als Nachholtermin, falls das Kantonsblatt nicht erreichbar war
+    - cron: "17 5,9,14 * * 3,6"
+    - cron: "17 5 * * 0,4"
   workflow_dispatch:
 
 permissions:
@@ -22,8 +24,15 @@ jobs:
         with:
           python-version: "3.12"
       - name: Daten holen und Seite bauen
-        run: python build.py
+        id: build
+        run: |
+          set +e
+          python build.py
+          code=$?
+          if [ $code -eq 75 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          exit $code
       - name: Änderungen speichern
+        if: steps.build.outputs.skip != '1'
         run: |
           git config user.name "kantonsblatt-bot"
           git config user.email "actions@users.noreply.github.com"

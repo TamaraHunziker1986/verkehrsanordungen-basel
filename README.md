@@ -20,7 +20,7 @@
 ## Wie es läuft
 
 - `build.py` holt die Meldungen über die Schnittstelle des Kantonsblatts und baut `docs/index.html` und `docs/data.json`. Einträge, die das Kantonsblatt vom Netz nimmt, werden aus `docs/data.json` übernommen und bleiben erhalten.
-- `.github/workflows/update.yml` startet das jeden Mittwoch und Samstag um 07:17 und 11:17 Uhr (Schweizer Winterzeit). Jeder Lauf schreibt `docs/letzter-lauf.txt`, damit GitHub den Zeitplan nicht wegen Inaktivität abschaltet. Schlägt ein Lauf fehl, schickt GitHub eine E-Mail an die Kontoinhaberin.
+- `.github/workflows/update.yml` startet das jeden Mittwoch und Samstag um 06:17, 10:17 und 15:17 Uhr, dazu Donnerstag und Sonntag um 06:17 Uhr als Nachholtermin (Schweizer Winterzeit). Ist das Kantonsblatt nicht erreichbar, bleibt die Seite unverändert, und der nächste Lauf versucht es wieder; GitHub meldet das nicht als Fehler. Jeder Lauf schreibt `docs/letzter-lauf.txt`, damit GitHub den Zeitplan nicht wegen Inaktivität abschaltet. Schlägt ein Lauf fehl, schickt GitHub eine E-Mail an die Kontoinhaberin.
 - Manuell starten: Actions, «Kantonsblatt aktualisieren», «Run workflow».
 - Die Seite wird über GitHub Pages aus dem Ordner `docs` veröffentlicht.
 

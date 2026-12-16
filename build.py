@@ -337,4 +337,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except OSError as e:  # Kantonsblatt nicht erreichbar (Zeitüberschreitung, Netzfehler)
+        print(f"Kantonsblatt nicht erreichbar ({e}). Seite bleibt unverändert, nächster Lauf versucht es wieder.")
+        sys.exit(75)
