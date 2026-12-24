@@ -225,7 +225,7 @@
    [
     "Bäckerei - Konditorei - Café Meier",
     "L",
-    57,
+    56,
     "Im langen Loh 114"
    ],
    [
@@ -251,13 +251,13 @@
    [
     "Innolith AG",
     "D",
-    24,
+    23,
     "Hirzbodenweg 95"
    ],
    [
     "Denner",
     "L",
-    27,
+    26,
     ""
    ],
    [
@@ -667,19 +667,19 @@
    [
     "The Point",
     "G",
-    87,
+    86,
     ""
    ],
    [
     "Office World",
     "L",
-    95,
+    94,
     "Münchensteinerstrasse 200"
    ],
    [
     "MediaMarkt",
     "L",
-    99,
+    98,
     "Münchensteinerstrasse 200"
    ]
   ],
@@ -1380,7 +1380,7 @@
    [
     "Migros Partner",
     "L",
-    19,
+    18,
     "Grenzacherweg 81"
    ]
   ],
@@ -1595,7 +1595,7 @@
    [
     "Osteria Little Italy",
     "G",
-    12,
+    11,
     "Binningerstrasse 9"
    ],
    [
@@ -1623,16 +1623,16 @@
     "Neuweilerstrasse 113"
    ],
    [
+    "Backstage Basel",
+    "G",
+    17,
+    ""
+   ],
+   [
     "Basel.vet AG Kleintierärzte",
     "M",
     17,
     "Neuweilerstrasse 112"
-   ],
-   [
-    "Backstage Basel",
-    "G",
-    18,
-    ""
    ],
    [
     "wedobike E-Bike Point",
@@ -1643,7 +1643,7 @@
    [
     "Musik Hug",
     "L",
-    38,
+    37,
     ""
    ],
    [
@@ -1661,7 +1661,7 @@
    [
     "Paddy Reilly's Irish Pub & Restaurant",
     "G",
-    64,
+    63,
     "Steinentorstrasse 45"
    ],
    [
@@ -1701,13 +1701,13 @@
     ""
    ],
    [
-    "The Barber Shop",
+    "hair we go",
     "L",
-    77,
+    76,
     ""
    ],
    [
-    "hair we go",
+    "The Barber Shop",
     "L",
     77,
     ""
@@ -1715,13 +1715,13 @@
    [
     "Grill Heuwaage",
     "G",
-    86,
+    85,
     "Steinentorstrasse 39"
    ],
    [
     "Verein Museums-PASS-Musées",
     "D",
-    87,
+    88,
     "Birsigstrasse 2"
    ],
    [
@@ -1733,7 +1733,7 @@
    [
     "Cafeteria",
     "G",
-    90,
+    91,
     ""
    ],
    [
@@ -1741,6 +1741,12 @@
     "G",
     94,
     "Steinenvorstadt 60"
+   ],
+   [
+    "Hair by Dilo",
+    "L",
+    98,
+    ""
    ],
    [
     "Restaurant Pizzeria Margherita",
@@ -1753,12 +1759,6 @@
     "L",
     99,
     "Steinentorstrasse 30"
-   ],
-   [
-    "Hair by Dilo",
-    "L",
-    99,
-    ""
    ]
   ],
   "ganze Strasse"
@@ -2102,7 +2102,7 @@
    [
     "Atelier Kleer",
     "L",
-    27,
+    28,
     "Lörracherstrasse 119"
    ],
    [
@@ -2114,7 +2114,7 @@
    [
     "Riehen-Lädeli",
     "L",
-    86,
+    87,
     ""
    ]
   ],
@@ -2630,7 +2630,7 @@
    [
     "Frequenz Manufaktur",
     "L",
-    7,
+    8,
     ""
    ],
    [
@@ -2696,7 +2696,7 @@
    [
     "Fish & More",
     "G",
-    30,
+    29,
     ""
    ],
    [
@@ -2718,16 +2718,16 @@
     ""
    ],
    [
+    "Porrum",
+    "G",
+    41,
+    "Steinentorberg 20"
+   ],
+   [
     "Saner Apotheke",
     "M",
     41,
     "Viaduktstrasse 12"
-   ],
-   [
-    "Porrum",
-    "G",
-    42,
-    "Steinentorberg 20"
    ],
    [
     "Hair Atelier",
@@ -2754,16 +2754,16 @@
     ""
    ],
    [
+    "Paddy Reilly's Irish Pub & Restaurant",
+    "G",
+    65,
+    "Steinentorstrasse 45"
+   ],
+   [
     "Denner",
     "L",
     66,
     "Viaduktstrasse 1"
-   ],
-   [
-    "Paddy Reilly's Irish Pub & Restaurant",
-    "G",
-    66,
-    "Steinentorstrasse 45"
    ],
    [
     "Markthalle Basel",
@@ -2810,7 +2810,7 @@
    [
     "Genedata",
     "D",
-    94,
+    93,
     ""
    ],
    [
@@ -2864,16 +2864,16 @@
     ""
    ],
    [
-    "zum Roten Faden",
-    "L",
-    49,
-    "Steinenring"
-   ],
-   [
     "Dorenbach Apotheke",
     "M",
     50,
     ""
+   ],
+   [
+    "zum Roten Faden",
+    "L",
+    50,
+    "Steinenring"
    ],
    [
     "Smarty",
@@ -2902,7 +2902,7 @@
    [
     "Büro Spreng",
     "D",
-    84,
+    83,
     "Birsigstrasse 90"
    ],
    [
@@ -3203,22 +3203,10 @@
     "Centralbahnstrasse 10"
    ],
    [
-    "Alte Post",
-    "G",
-    27,
-    "Centralbahnstrasse 21"
-   ],
-   [
     "Drinks of the World",
     "L",
     28,
     "Centralbahnstrasse 16"
-   ],
-   [
-    "Steinbock",
-    "G",
-    28,
-    "Centralbahnstrasse 19"
    ],
    [
     "Subway",
@@ -3383,6 +3371,12 @@
     ""
    ],
    [
+    "Sixt",
+    "A",
+    81,
+    ""
+   ],
+   [
     "A-Chau",
     "L",
     82,
@@ -3537,15 +3531,15 @@
   "BP-BS20-0000000888",
   [
    [
-    "Unia",
+    "Gewerkschaftshaus Basel",
     "D",
     5,
     "Rebgasse 1"
    ],
    [
-    "Gewerkschaftshaus Basel",
+    "Unia",
     "D",
-    6,
+    5,
     "Rebgasse 1"
    ],
    [
@@ -3555,28 +3549,28 @@
     ""
    ],
    [
+    "McOptic",
+    "L",
+    7,
+    "Greifengasse 1"
+   ],
+   [
     "Oetlinger-Buvette",
     "G",
     7,
     "Unterer Rheinweg"
    ],
    [
-    "Klybeck Apotheke",
-    "M",
-    8,
-    "Klybeckstrasse 27"
-   ],
-   [
-    "McOptic",
-    "L",
-    8,
-    "Greifengasse 1"
-   ],
-   [
     "Bean in Progress",
     "G",
-    9,
+    8,
     "Rebgasse 1"
+   ],
+   [
+    "Ambassador",
+    "L",
+    9,
+    ""
    ],
    [
     "Du Pont",
@@ -3589,6 +3583,12 @@
     "L",
     9,
     "Klybeckstrasse 94"
+   ],
+   [
+    "Klybeck Apotheke",
+    "M",
+    9,
+    "Klybeckstrasse 27"
    ],
    [
     "Lily's",
@@ -3621,16 +3621,16 @@
     ""
    ],
    [
-    "Ambassador",
-    "L",
-    10,
-    ""
-   ],
-   [
     "Anic",
     "L",
     10,
     "Klybeckstrasse 9"
+   ],
+   [
+    "Antik Café Bar",
+    "G",
+    10,
+    ""
    ],
    [
     "Boo",
@@ -3653,6 +3653,12 @@
    [
     "Coiffeur Livia",
     "L",
+    10,
+    ""
+   ],
+   [
+    "Finkmüller",
+    "G",
     10,
     ""
    ],
@@ -3711,37 +3717,19 @@
     "Klybeckstrasse 90"
    ],
    [
-    "net Reisen",
-    "L",
-    10,
-    ""
-   ],
-   [
-    "Antik Café Bar",
-    "G",
-    11,
-    ""
-   ],
-   [
     "Chemiserie",
     "L",
     11,
     "Klybeckstrasse 58"
    ],
    [
-    "Enotéka Wildwines",
-    "H",
-    11,
-    "Klybeckstrasse 50"
-   ],
-   [
-    "Finkmüller",
-    "G",
+    "k kiosk",
+    "L",
     11,
     ""
    ],
    [
-    "k kiosk",
+    "net Reisen",
     "L",
     11,
     ""
@@ -3767,6 +3755,18 @@
    [
     "Empanadas",
     "G",
+    12,
+    ""
+   ],
+   [
+    "Enotéka Wildwines",
+    "H",
+    12,
+    "Klybeckstrasse 50"
+   ],
+   [
+    "OH! Blumen",
+    "L",
     12,
     ""
    ],
@@ -3801,12 +3801,6 @@
     ""
    ],
    [
-    "Bäckerei Kult",
-    "L",
-    13,
-    "Voltaplatz 1"
-   ],
-   [
     "HIOB Brockenstube",
     "L",
     13,
@@ -3835,12 +3829,6 @@
     "L",
     13,
     "Untere Rebgasse 22"
-   ],
-   [
-    "OH! Blumen",
-    "L",
-    13,
-    ""
    ],
    [
     "Phil's Chicken",
@@ -3879,6 +3867,12 @@
     ""
    ],
    [
+    "Bäckerei Kult",
+    "L",
+    14,
+    "Voltaplatz 1"
+   ],
+   [
     "Chemiserie - Mode Recycling",
     "L",
     14,
@@ -3909,12 +3903,6 @@
     ""
    ],
    [
-    "Ivan's barbershop",
-    "L",
-    15,
-    ""
-   ],
-   [
     "Libelle",
     "G",
     15,
@@ -3923,6 +3911,12 @@
    [
     "Läckerli Huus",
     "L",
+    15,
+    ""
+   ],
+   [
+    "Mara Wunderkammer",
+    "G",
     15,
     ""
    ],
@@ -3959,6 +3953,18 @@
    [
     "Greifen Apotheke",
     "M",
+    16,
+    ""
+   ],
+   [
+    "Hotelplan",
+    "L",
+    16,
+    "Untere Rebgasse 8"
+   ],
+   [
+    "Ivan's barbershop",
+    "L",
     16,
     ""
    ],
@@ -4011,12 +4017,6 @@
     ""
    ],
    [
-    "Hotelplan",
-    "L",
-    17,
-    "Untere Rebgasse 8"
-   ],
-   [
     "Interdiscount",
     "L",
     17,
@@ -4053,12 +4053,6 @@
     "Oetlingerstrasse 64"
    ],
    [
-    "Valentino's Place",
-    "G",
-    18,
-    "Kandererstrasse 35"
-   ],
-   [
     "Aldi",
     "L",
     19,
@@ -4077,6 +4071,12 @@
     ""
    ],
    [
+    "Kulturbüro Basel",
+    "D",
+    19,
+    "Florastrasse 1"
+   ],
+   [
     "RiiBistro",
     "G",
     19,
@@ -4087,6 +4087,12 @@
     "G",
     19,
     ""
+   ],
+   [
+    "Valentino's Place",
+    "G",
+    19,
+    "Kandererstrasse 35"
    ],
    [
     "Zum schiefen Eck",
@@ -4107,22 +4113,16 @@
     "Klybeckstrasse 45"
    ],
    [
-    "Kulturbüro Basel",
-    "D",
+    "Dönerstop",
+    "G",
     20,
-    "Florastrasse 1"
+    "Untere Rebgasse 5"
    ],
    [
     "Beauty Nails",
     "L",
     21,
     "Untere Rebgasse 17"
-   ],
-   [
-    "Dönerstop",
-    "G",
-    21,
-    "Untere Rebgasse 5"
    ],
    [
     "Perron",
@@ -4203,22 +4203,28 @@
     "Rebgasse 12-14"
    ],
    [
-    "terre des hommes Schweiz",
-    "D",
-    24,
-    ""
-   ],
-   [
     "Brocanthaus Bollig",
     "L",
     25,
     "Klybeckstrasse 20"
    ],
    [
+    "terre des hommes Schweiz",
+    "D",
+    25,
+    ""
+   ],
+   [
     "Bon Gout",
     "G",
     26,
     "Feldbergstrasse 56"
+   ],
+   [
+    "East West Hotel",
+    "U",
+    26,
+    "Rheingasse 8"
    ],
    [
     "OFF",
@@ -4237,12 +4243,6 @@
     "D",
     27,
     ""
-   ],
-   [
-    "East West Hotel",
-    "U",
-    27,
-    "Rheingasse 8"
    ],
    [
     "Shop 4057",
@@ -4269,6 +4269,12 @@
     "Klybeckstrasse 1b"
    ],
    [
+    "Druckkollektiv Phönix",
+    "L",
+    29,
+    "Offenburgerstrasse 56"
+   ],
+   [
     "Frankie Frankie",
     "L",
     29,
@@ -4281,12 +4287,6 @@
     "Greifengasse 2"
    ],
    [
-    "Druckkollektiv Phönix",
-    "L",
-    30,
-    "Offenburgerstrasse 56"
-   ],
-   [
     "Merian",
     "U",
     30,
@@ -4297,12 +4297,6 @@
     "L",
     30,
     "Amerbachstrasse 6"
-   ],
-   [
-    "k kiosk",
-    "L",
-    30,
-    ""
    ],
    [
     "Fisk & Øl",
@@ -4323,6 +4317,12 @@
     "Feldbergstrasse 43"
    ],
    [
+    "k kiosk",
+    "L",
+    31,
+    ""
+   ],
+   [
     "Bläsimarkt",
     "L",
     32,
@@ -4341,16 +4341,16 @@
     "Klybeckstrasse 20"
    ],
    [
+    "Save the Yarn",
+    "L",
+    32,
+    ""
+   ],
+   [
     "Plattfon Records",
     "L",
     33,
     "Feldbergstrasse 48"
-   ],
-   [
-    "Save the Yarn",
-    "L",
-    33,
-    ""
    ],
    [
     "Sultan Saray",
@@ -4503,16 +4503,16 @@
     ""
    ],
    [
+    "Decathlon",
+    "L",
+    42,
+    "Greifengasse 23"
+   ],
+   [
     "Claus & Carla Coiffure",
     "L",
     43,
     "Clarastrasse 2"
-   ],
-   [
-    "Decathlon",
-    "L",
-    43,
-    "Greifengasse 23"
    ],
    [
     "Honorarkonsulat der Tschechischen Republik",
@@ -4599,12 +4599,6 @@
     "Rheingasse 13"
    ],
    [
-    "Aggarwal",
-    "L",
-    48,
-    ""
-   ],
-   [
     "Brauerzunft",
     "G",
     48,
@@ -4614,6 +4608,12 @@
     "Kulturbox",
     "D",
     48,
+    ""
+   ],
+   [
+    "Aggarwal",
+    "L",
+    49,
     ""
    ],
    [
@@ -4635,6 +4635,12 @@
     "Clarastrasse 2"
    ],
    [
+    "Chanthabury",
+    "G",
+    50,
+    "Feldbergstrasse 57"
+   ],
+   [
     "Multi Kitchen Markthalle Feldberg",
     "G",
     50,
@@ -4647,10 +4653,10 @@
     ""
    ],
    [
-    "Chanthabury",
-    "G",
+    "Rotkreuz Fashion",
+    "L",
     51,
-    "Feldbergstrasse 57"
+    ""
    ],
    [
     "Sunrise",
@@ -4677,18 +4683,6 @@
     ""
    ],
    [
-    "Reuter Architekten",
-    "D",
-    52,
-    ""
-   ],
-   [
-    "Rotkreuz Fashion",
-    "L",
-    52,
-    ""
-   ],
-   [
     "Bridge Bar",
     "G",
     53,
@@ -4705,6 +4699,12 @@
     "H",
     53,
     "Markgräflerstrasse 14"
+   ],
+   [
+    "Reuter Architekten",
+    "D",
+    53,
+    ""
    ],
    [
     "Sottosopra",
@@ -4725,6 +4725,12 @@
     ""
    ],
    [
+    "Sozialhilfe des Kantons Basel-Stadt",
+    "D",
+    55,
+    "Klybeckstrasse 15"
+   ],
+   [
     "Grotto",
     "G",
     56,
@@ -4743,12 +4749,6 @@
     ""
    ],
    [
-    "Sozialhilfe des Kantons Basel-Stadt",
-    "D",
-    56,
-    "Klybeckstrasse 15"
-   ],
-   [
     "Dosenbach",
     "L",
     57,
@@ -4763,7 +4763,7 @@
    [
     "Pizza Maestro",
     "G",
-    57,
+    58,
     "Feldbergstrasse 5"
    ],
    [
@@ -4785,12 +4785,6 @@
     ""
    ],
    [
-    "Migros",
-    "L",
-    60,
-    "Untere Rebgasse 11"
-   ],
-   [
     "Saxer Treuhand",
     "D",
     60,
@@ -4807,6 +4801,12 @@
     "G",
     61,
     "Haltingerstrasse 11"
+   ],
+   [
+    "Migros",
+    "L",
+    61,
+    "Untere Rebgasse 11"
    ],
    [
     "Delfin",
@@ -4857,14 +4857,14 @@
     "Greifengasse 8"
    ],
    [
-    "Feldberg42",
-    "D",
-    64,
+    "FETAG",
+    "L",
+    65,
     ""
    ],
    [
-    "FETAG",
-    "L",
+    "Feldberg42",
+    "D",
     65,
     ""
    ],
@@ -4893,12 +4893,6 @@
     "Rheingasse 19"
    ],
    [
-    "Leben mit Autismus",
-    "D",
-    67,
-    ""
-   ],
-   [
     "Manor Food",
     "L",
     67,
@@ -4911,9 +4905,15 @@
     ""
    ],
    [
+    "Leben mit Autismus",
+    "D",
+    68,
+    ""
+   ],
+   [
     "Brandl Confiserie Bäckerei Conditorei",
     "L",
-    69,
+    70,
     "Wattstrasse 27"
    ],
    [
@@ -4923,16 +4923,16 @@
     "Clarastrasse 11"
    ],
    [
-    "Lalibela Äthiopisches Restaurant",
-    "G",
-    70,
-    "Amerbachstrasse 14"
-   ],
-   [
     "Kiosk",
     "G",
     71,
     ""
+   ],
+   [
+    "Lalibela Äthiopisches Restaurant",
+    "G",
+    71,
+    "Amerbachstrasse 14"
    ],
    [
     "Manora",
@@ -4947,14 +4947,14 @@
     "Claragraben 83"
    ],
    [
-    "Shop",
-    "L",
-    74,
-    ""
+    "Novartis Pavillon Café",
+    "G",
+    73,
+    "St. Johanns-Hafen-Weg 5"
    ],
    [
-    "White Horse",
-    "U",
+    "Shop",
+    "L",
     74,
     ""
    ],
@@ -4967,6 +4967,12 @@
    [
     "Vinarte",
     "L",
+    75,
+    ""
+   ],
+   [
+    "White Horse",
+    "U",
     75,
     ""
    ],
@@ -5019,16 +5025,16 @@
     "Sperrstrasse 12"
    ],
    [
-    "Kantine Klybeck 610",
-    "G",
-    81,
-    ""
-   ],
-   [
     "Manor",
     "L",
     81,
     "Greifengasse 22"
+   ],
+   [
+    "Kantine Klybeck 610",
+    "G",
+    82,
+    ""
    ],
    [
     "Amavita",
@@ -5063,7 +5069,7 @@
    [
     "Feldberg-Schneiderei",
     "L",
-    85,
+    86,
     ""
    ],
    [
@@ -5115,12 +5121,6 @@
     "Kleinhüningerstrasse 87"
    ],
    [
-    "Horburglädeli",
-    "L",
-    90,
-    "Horburgstrasse 17"
-   ],
-   [
     "Coiffeur Vanessa",
     "L",
     91,
@@ -5133,16 +5133,16 @@
     "Greifengasse 17"
    ],
    [
+    "Horburglädeli",
+    "L",
+    91,
+    "Horburgstrasse 17"
+   ],
+   [
     "SO Pizza",
     "G",
     92,
     "Klingental 8"
-   ],
-   [
-    "Restaurant Lu",
-    "G",
-    93,
-    "Feldbergstrasse 70"
    ],
    [
     "Schall und Rauch Bar",
@@ -5157,6 +5157,12 @@
     ""
    ],
    [
+    "Restaurant Lu",
+    "G",
+    94,
+    "Feldbergstrasse 70"
+   ],
+   [
     "Viweedy CBD",
     "L",
     94,
@@ -5167,12 +5173,6 @@
     "G",
     95,
     "Oetlingerstrasse 84"
-   ],
-   [
-    "Pizzeria Breisacherhof",
-    "G",
-    95,
-    ""
    ],
    [
     "Verein Bajour",
@@ -5187,9 +5187,21 @@
     "Claragraben 138"
    ],
    [
+    "Pizzeria Breisacherhof",
+    "G",
+    96,
+    ""
+   ],
+   [
     "Stiftung Weizenkorn",
     "D",
     96,
+    ""
+   ],
+   [
+    "Atelier Fontana",
+    "H",
+    97,
     ""
    ],
    [
@@ -5197,12 +5209,6 @@
     "G",
     97,
     "Greifengasse 15"
-   ],
-   [
-    "Atelier Fontana",
-    "H",
-    98,
-    ""
    ],
    [
     "Cinzia Muscara",
@@ -5347,7 +5353,7 @@
    [
     "Dentia",
     "M",
-    24,
+    23,
     ""
    ],
    [
@@ -5448,7 +5454,7 @@
    [
     "KaffeeFenster",
     "G",
-    75,
+    76,
     "Socinstrasse 55"
    ],
    [
@@ -5466,13 +5472,13 @@
    [
     "Dr. med. Daniel Stöckli",
     "M",
-    90,
+    91,
     ""
    ],
    [
     "Philippe Amstein",
     "L",
-    99,
+    98,
     ""
    ]
   ],
@@ -5744,16 +5750,16 @@
     "Riehenstrasse 64"
    ],
    [
-    "L'antico barbiere",
-    "L",
-    18,
-    "Hammerstrasse 24"
-   ],
-   [
     "New Asia Market",
     "L",
-    18,
+    17,
     ""
+   ],
+   [
+    "L'antico barbiere",
+    "L",
+    19,
+    "Hammerstrasse 24"
    ],
    [
     "Kiosk",
@@ -5768,16 +5774,16 @@
     ""
    ],
    [
-    "Toppharm Apotheke Badisher Bahnhof",
-    "M",
-    25,
-    "Schwarzwaldallee 173"
-   ],
-   [
     "Denner Express",
     "L",
     26,
     ""
+   ],
+   [
+    "Toppharm Apotheke Badisher Bahnhof",
+    "M",
+    26,
+    "Schwarzwaldallee 173"
    ],
    [
     "HairDesign Richard",
@@ -5800,20 +5806,20 @@
    [
     "Anjappar",
     "G",
-    41,
+    42,
     "Schwarzwaldallee 175"
+   ],
+   [
+    "Parkhaus Badischer Bahnhof",
+    "D",
+    46,
+    "Schwarzwaldstrasse 160"
    ],
    [
     "Möbel Schönenberger",
     "L",
     47,
     ""
-   ],
-   [
-    "Parkhaus Badischer Bahnhof",
-    "D",
-    47,
-    "Schwarzwaldstrasse 160"
    ],
    [
     "Migros",
@@ -5834,16 +5840,16 @@
     ""
    ],
    [
+    "Artenreich",
+    "L",
+    64,
+    "Inzlingerstrasse 320"
+   ],
+   [
     "In Love with Fire - Feuershow, Lichtshow, Walkact",
     "D",
     64,
     "Allmendstrasse 14"
-   ],
-   [
-    "Artenreich",
-    "L",
-    65,
-    "Inzlingerstrasse 320"
    ],
    [
     "Thai Family",
@@ -5938,7 +5944,7 @@
    [
     "Basler Kantonalbank",
     "D",
-    93,
+    94,
     "Rosentalstrasse 71"
    ],
    [
@@ -7102,7 +7108,7 @@
    [
     "Coop",
     "L",
-    12,
+    11,
     ""
    ],
    [
@@ -7132,7 +7138,7 @@
    [
     "Kind Hörzentrale",
     "L",
-    35,
+    34,
     "Hardstrasse 83"
    ],
    [
@@ -7327,21 +7333,15 @@
     "Ahornstrasse 10"
    ],
    [
-    "Neri",
-    "L",
-    14,
-    ""
-   ],
-   [
     "LaDiva",
     "G",
     15,
     "Ahornstrasse 21"
    ],
    [
-    "Shell",
-    "A",
-    26,
+    "Neri",
+    "L",
+    15,
     ""
    ],
    [
@@ -7349,6 +7349,12 @@
     "L",
     26,
     "Ahornstrasse 3"
+   ],
+   [
+    "Shell",
+    "A",
+    27,
+    ""
    ],
    [
     "Ahornapotheke",
@@ -7365,7 +7371,7 @@
    [
     "Lima 31",
     "G",
-    44,
+    45,
     "Friedrichstrasse 25"
    ],
    [
@@ -7443,16 +7449,16 @@
     "Riehenstrasse 64"
    ],
    [
-    "L'antico barbiere",
-    "L",
-    18,
-    "Hammerstrasse 24"
-   ],
-   [
     "New Asia Market",
     "L",
-    18,
+    17,
     ""
+   ],
+   [
+    "L'antico barbiere",
+    "L",
+    19,
+    "Hammerstrasse 24"
    ],
    [
     "Kiosk",
@@ -7467,16 +7473,16 @@
     ""
    ],
    [
-    "Toppharm Apotheke Badisher Bahnhof",
-    "M",
-    25,
-    "Schwarzwaldallee 173"
-   ],
-   [
     "Denner Express",
     "L",
     26,
     ""
+   ],
+   [
+    "Toppharm Apotheke Badisher Bahnhof",
+    "M",
+    26,
+    "Schwarzwaldallee 173"
    ],
    [
     "HairDesign Richard",
@@ -7499,20 +7505,20 @@
    [
     "Anjappar",
     "G",
-    41,
+    42,
     "Schwarzwaldallee 175"
+   ],
+   [
+    "Parkhaus Badischer Bahnhof",
+    "D",
+    46,
+    "Schwarzwaldstrasse 160"
    ],
    [
     "Möbel Schönenberger",
     "L",
     47,
     ""
-   ],
-   [
-    "Parkhaus Badischer Bahnhof",
-    "D",
-    47,
-    "Schwarzwaldstrasse 160"
    ],
    [
     "Migros",
@@ -7533,16 +7539,16 @@
     ""
    ],
    [
+    "Artenreich",
+    "L",
+    64,
+    "Inzlingerstrasse 320"
+   ],
+   [
     "In Love with Fire - Feuershow, Lichtshow, Walkact",
     "D",
     64,
     "Allmendstrasse 14"
-   ],
-   [
-    "Artenreich",
-    "L",
-    65,
-    "Inzlingerstrasse 320"
    ],
    [
     "Thai Family",
@@ -7637,7 +7643,7 @@
    [
     "Basler Kantonalbank",
     "D",
-    93,
+    94,
     "Rosentalstrasse 71"
    ],
    [
@@ -8495,13 +8501,13 @@
    [
     "FCB Fanshop",
     "L",
-    48,
+    49,
     ""
    ],
    [
     "Kestenholz Auto AG",
     "A",
-    52,
+    51,
     "St. Jakobs-Strasse 399"
    ],
    [
@@ -8537,7 +8543,7 @@
    [
     "Mc PaperLand",
     "L",
-    100,
+    99,
     "St. Jakobs-Strasse 397"
    ]
   ],
@@ -9350,15 +9356,9 @@
   "VE-BS40-0000001436",
   [
    [
-    "Alte Post",
-    "G",
-    11,
-    "Centralbahnstrasse 21"
-   ],
-   [
     "Suva",
     "D",
-    15,
+    16,
     "St. Jakobs-Strasse 24"
    ],
    [
@@ -9390,12 +9390,6 @@
     "G",
     32,
     "St. Alban-Anlage 26"
-   ],
-   [
-    "Steinbock",
-    "G",
-    33,
-    "Centralbahnstrasse 19"
    ],
    [
     "UBS",
@@ -9448,7 +9442,7 @@
    [
     "Mantila",
     "G",
-    78,
+    79,
     ""
    ],
    [
@@ -9460,14 +9454,8 @@
    [
     "Gaia",
     "U",
-    83,
+    82,
     "Centralbahnstrasse 13-15"
-   ],
-   [
-    "VisionApartments",
-    "U",
-    89,
-    "Nauenstrasse 55"
    ],
    [
     "Jobix",
@@ -9476,16 +9464,22 @@
     ""
    ],
    [
-    "Bistra Bau AG",
-    "D",
-    96,
-    ""
+    "VisionApartments",
+    "U",
+    90,
+    "Nauenstrasse 55"
    ],
    [
     "Europcar",
     "A",
     96,
     "Nauenstrasse 55"
+   ],
+   [
+    "Bistra Bau AG",
+    "D",
+    97,
+    ""
    ]
   ],
   "Abschnitt"
@@ -9553,16 +9547,22 @@
   "VE-BS40-0000001442",
   [
    [
-    "Klybeck Apotheke",
-    "M",
-    8,
-    "Klybeckstrasse 27"
+    "Ambassador",
+    "L",
+    9,
+    ""
    ],
    [
     "K-PONY",
     "L",
     9,
     "Klybeckstrasse 94"
+   ],
+   [
+    "Klybeck Apotheke",
+    "M",
+    9,
+    "Klybeckstrasse 27"
    ],
    [
     "Shiro",
@@ -9589,16 +9589,16 @@
     ""
    ],
    [
-    "Ambassador",
-    "L",
-    10,
-    ""
-   ],
-   [
     "Anic",
     "L",
     10,
     "Klybeckstrasse 9"
+   ],
+   [
+    "Antik Café Bar",
+    "G",
+    10,
+    ""
    ],
    [
     "Boo",
@@ -9615,6 +9615,12 @@
    [
     "Coiffeur Livia",
     "L",
+    10,
+    ""
+   ],
+   [
+    "Finkmüller",
+    "G",
     10,
     ""
    ],
@@ -9667,37 +9673,19 @@
     "Klybeckstrasse 90"
    ],
    [
-    "net Reisen",
-    "L",
-    10,
-    ""
-   ],
-   [
-    "Antik Café Bar",
-    "G",
-    11,
-    ""
-   ],
-   [
     "Chemiserie",
     "L",
     11,
     "Klybeckstrasse 58"
    ],
    [
-    "Enotéka Wildwines",
-    "H",
-    11,
-    "Klybeckstrasse 50"
-   ],
-   [
-    "Finkmüller",
-    "G",
+    "k kiosk",
+    "L",
     11,
     ""
    ],
    [
-    "k kiosk",
+    "net Reisen",
     "L",
     11,
     ""
@@ -9713,6 +9701,18 @@
     "G",
     12,
     "Klybeckstrasse 174"
+   ],
+   [
+    "Enotéka Wildwines",
+    "H",
+    12,
+    "Klybeckstrasse 50"
+   ],
+   [
+    "OH! Blumen",
+    "L",
+    12,
+    ""
    ],
    [
     "Pizza Picassso",
@@ -9749,12 +9749,6 @@
     "G",
     13,
     "Klybeckstrasse 34"
-   ],
-   [
-    "OH! Blumen",
-    "L",
-    13,
-    ""
    ],
    [
     "Phil's Chicken",
@@ -9805,18 +9799,6 @@
     "Klybeckstrasse 142"
    ],
    [
-    "Empanadas",
-    "G",
-    15,
-    ""
-   ],
-   [
-    "Ivan's barbershop",
-    "L",
-    15,
-    ""
-   ],
-   [
     "DejaVu",
     "G",
     16,
@@ -9824,6 +9806,18 @@
    ],
    [
     "Designbutik",
+    "L",
+    16,
+    ""
+   ],
+   [
+    "Empanadas",
+    "G",
+    16,
+    ""
+   ],
+   [
+    "Ivan's barbershop",
     "L",
     16,
     ""
@@ -9859,12 +9853,6 @@
     "Oetlingerstrasse 64"
    ],
    [
-    "Valentino's Place",
-    "G",
-    18,
-    "Kandererstrasse 35"
-   ],
-   [
     "Dreirosen Apotheke",
     "M",
     19,
@@ -9877,6 +9865,18 @@
     ""
    ],
    [
+    "Kulturbüro Basel",
+    "D",
+    19,
+    "Florastrasse 1"
+   ],
+   [
+    "Valentino's Place",
+    "G",
+    19,
+    "Kandererstrasse 35"
+   ],
+   [
     "Bläsi Apotheke",
     "M",
     20,
@@ -9887,12 +9887,6 @@
     "L",
     20,
     "Klybeckstrasse 45"
-   ],
-   [
-    "Kulturbüro Basel",
-    "D",
-    20,
-    "Florastrasse 1"
    ],
    [
     "Müller Schuh Outlet",
@@ -9951,7 +9945,7 @@
    [
     "Druckkollektiv Phönix",
     "L",
-    30,
+    29,
     "Offenburgerstrasse 56"
    ],
    [
@@ -10077,11 +10071,17 @@
    [
     "Chanthabury",
     "G",
-    51,
+    50,
     "Feldbergstrasse 57"
    ],
    [
     "Paul Ullrich AG – Wein und Spirituosen",
+    "L",
+    51,
+    ""
+   ],
+   [
+    "Rotkreuz Fashion",
     "L",
     51,
     ""
@@ -10105,22 +10105,16 @@
     ""
    ],
    [
-    "Reuter Architekten",
-    "D",
-    52,
-    ""
-   ],
-   [
-    "Rotkreuz Fashion",
-    "L",
-    52,
-    ""
-   ],
-   [
     "Peppone Mercado",
     "H",
     53,
     "Markgräflerstrasse 14"
+   ],
+   [
+    "Reuter Architekten",
+    "D",
+    53,
+    ""
    ],
    [
     "Vyn",
@@ -10135,16 +10129,16 @@
     ""
    ],
    [
+    "Sozialhilfe des Kantons Basel-Stadt",
+    "D",
+    55,
+    "Klybeckstrasse 15"
+   ],
+   [
     "KABAR",
     "G",
     56,
     "Klybeckstrasse 1b"
-   ],
-   [
-    "Sozialhilfe des Kantons Basel-Stadt",
-    "D",
-    56,
-    "Klybeckstrasse 15"
    ],
    [
     "Michelle Tamar",
@@ -10183,26 +10177,26 @@
     ""
    ],
    [
-    "Henry's",
-    "G",
-    63,
-    ""
-   ],
-   [
     "Lu",
     "G",
     63,
     "Feldbergstrasse 60"
    ],
    [
-    "Feldberg42",
-    "D",
+    "Henry's",
+    "G",
     64,
     ""
    ],
    [
     "FETAG",
     "L",
+    65,
+    ""
+   ],
+   [
+    "Feldberg42",
+    "D",
     65,
     ""
    ],
@@ -10221,19 +10215,25 @@
    [
     "Leben mit Autismus",
     "D",
-    67,
+    68,
     ""
    ],
    [
     "Lalibela Äthiopisches Restaurant",
     "G",
-    70,
+    71,
     "Amerbachstrasse 14"
    ],
    [
     "Shop",
     "L",
     75,
+    ""
+   ],
+   [
+    "Mara Wunderkammer",
+    "G",
+    79,
     ""
    ],
    [
@@ -10257,7 +10257,7 @@
    [
     "Kantine Klybeck 610",
     "G",
-    81,
+    82,
     ""
    ],
    [
@@ -10267,16 +10267,16 @@
     "Feldbergstrasse 67"
    ],
    [
-    "Feldberg-Schneiderei",
-    "L",
-    85,
-    ""
-   ],
-   [
     "Beauty Nails",
     "L",
     86,
     "Untere Rebgasse 17"
+   ],
+   [
+    "Feldberg-Schneiderei",
+    "L",
+    86,
+    ""
    ],
    [
     "Vasa",
@@ -10297,12 +10297,6 @@
     "Kleinhüningerstrasse 87"
    ],
    [
-    "Horburglädeli",
-    "L",
-    90,
-    "Horburgstrasse 17"
-   ],
-   [
     "Aldi",
     "L",
     91,
@@ -10315,28 +10309,34 @@
     ""
    ],
    [
+    "Horburglädeli",
+    "L",
+    91,
+    "Horburgstrasse 17"
+   ],
+   [
     "Zebra",
     "L",
     92,
     "Webergasse 34"
    ],
    [
+    "Ahmet Barbershop",
+    "L",
+    94,
+    ""
+   ],
+   [
     "CityPop Basel Clara",
     "U",
-    93,
+    94,
     "Webergasse 34"
    ],
    [
     "Restaurant Lu",
     "G",
-    93,
-    "Feldbergstrasse 70"
-   ],
-   [
-    "Ahmet Barbershop",
-    "L",
     94,
-    ""
+    "Feldbergstrasse 70"
    ],
    [
     "TomoDomo le Flux",
@@ -10363,12 +10363,6 @@
     ""
    ],
    [
-    "Pizzeria Breisacherhof",
-    "G",
-    95,
-    ""
-   ],
-   [
     "Whisky Bar",
     "G",
     95,
@@ -10381,9 +10375,21 @@
     ""
    ],
    [
+    "Pizzeria Breisacherhof",
+    "G",
+    96,
+    ""
+   ],
+   [
     "Stiftung Weizenkorn",
     "D",
     96,
+    ""
+   ],
+   [
+    "Atelier Fontana",
+    "H",
+    97,
     ""
    ],
    [
@@ -10391,12 +10397,6 @@
     "G",
     97,
     "Klingental 8"
-   ],
-   [
-    "Atelier Fontana",
-    "H",
-    98,
-    ""
    ],
    [
     "Muusfalle",
@@ -10633,7 +10633,7 @@
    [
     "Coiffeur Chic Salon",
     "L",
-    52,
+    51,
     ""
    ],
    [
@@ -10645,7 +10645,7 @@
    [
     "Dervis Imbiss",
     "G",
-    58,
+    57,
     "Hegenheimerstrasse 64"
    ],
    [
@@ -10707,26 +10707,32 @@
    [
     "Avia",
     "A",
-    59,
+    60,
     ""
    ],
    [
     "Garage Keigel",
     "A",
-    67,
+    68,
     "St. Alban-Anlage 72"
    ],
    [
     "SPAR express",
     "L",
-    75,
+    76,
     "St. Alban-Anlage 72"
    ],
    [
     "Nuredini",
     "H",
-    83,
+    84,
     ""
+   ],
+   [
+    "TeamWolke GmbH",
+    "D",
+    100,
+    "St. Alban-Kirchrain 6"
    ]
   ],
   "Adresse, ganze Strasse"
@@ -10773,18 +10779,6 @@
     ""
    ],
    [
-    "Basler Orthopädie René Ruepp AG",
-    "L",
-    10,
-    "Austrasse 109"
-   ],
-   [
-    "Diagonal",
-    "L",
-    10,
-    ""
-   ],
-   [
     "Salva",
     "H",
     10,
@@ -10797,16 +10791,16 @@
     ""
    ],
    [
-    "Dr. med. Daniel Stöckli",
-    "M",
+    "Basler Orthopädie René Ruepp AG",
+    "L",
     11,
-    ""
+    "Austrasse 109"
    ],
    [
-    "Manuel Herz Architekten",
-    "D",
+    "Diagonal",
+    "L",
     11,
-    "Schützenmattstrasse 11"
+    ""
    ],
    [
     "Sammy The Barber",
@@ -10815,16 +10809,28 @@
     ""
    ],
    [
-    "Tuk Tuk",
-    "G",
-    11,
-    "Leimenstrasse 41"
+    "Dr. med. Daniel Stöckli",
+    "M",
+    12,
+    ""
+   ],
+   [
+    "Manuel Herz Architekten",
+    "D",
+    12,
+    "Schützenmattstrasse 11"
    ],
    [
     "Schlüssel Sesam AG",
     "H",
     12,
     ""
+   ],
+   [
+    "Tuk Tuk",
+    "G",
+    12,
+    "Leimenstrasse 41"
    ],
    [
     "avec",
@@ -10871,7 +10877,7 @@
    [
     "Miller & Maranta Architekten",
     "D",
-    15,
+    16,
     "Schützenmattstrasse 31"
    ],
    [
@@ -10893,16 +10899,16 @@
     ""
    ],
    [
+    "Nón Lá",
+    "G",
+    18,
+    "Schützenmattstrasse 1"
+   ],
+   [
     "Baba's Döner Pizza",
     "G",
     19,
     "Schützenmattstrasse 30"
-   ],
-   [
-    "Nón Lá",
-    "G",
-    19,
-    "Schützenmattstrasse 1"
    ],
    [
     "Wäscherei Plüss",
@@ -10953,6 +10959,12 @@
     ""
    ],
    [
+    "Nun Coiffure",
+    "L",
+    24,
+    ""
+   ],
+   [
     "Sophy's Grooming",
     "L",
     24,
@@ -10971,12 +10983,6 @@
     ""
    ],
    [
-    "Nun Coiffure",
-    "L",
-    25,
-    ""
-   ],
-   [
     "Greatwaves",
     "L",
     27,
@@ -10985,7 +10991,7 @@
    [
     "Buchmann",
     "L",
-    29,
+    28,
     "Spalenvorstadt 8"
    ],
    [
@@ -11021,20 +11027,20 @@
    [
     "Dolve Vista Optik",
     "L",
-    34,
+    35,
     "Spalenvorstadt 20"
-   ],
-   [
-    "Schützenhaus",
-    "G",
-    34,
-    "Schützenmattstrasse 56"
    ],
    [
     "Rudi Rüssel",
     "A",
     35,
     ""
+   ],
+   [
+    "Schützenhaus",
+    "G",
+    35,
+    "Schützenmattstrasse 56"
    ],
    [
     "Blaser Architekten",
@@ -11045,7 +11051,7 @@
    [
     "Kinderarztpraxis Steinenring Dr. Buess, Dr. Frey",
     "M",
-    39,
+    40,
     "Steinenring 3"
    ],
    [
@@ -11105,20 +11111,20 @@
    [
     "Büchler",
     "L",
-    54,
+    53,
     "Spalenring 140"
-   ],
-   [
-    "Zentrum für Jüdische Studien der Universität Basel",
-    "D",
-    54,
-    ""
    ],
    [
     "Kulturist GmbH",
     "D",
     55,
     "Schützenmattstrasse 43"
+   ],
+   [
+    "Zentrum für Jüdische Studien der Universität Basel",
+    "D",
+    55,
+    ""
    ],
    [
     "Äss-Bar",
@@ -11133,12 +11139,6 @@
     ""
    ],
    [
-    "Borromäum (Kulturzentrum, Restaurant)",
-    "G",
-    62,
-    ""
-   ],
-   [
     "Brigitte Ditzler - haute couture",
     "L",
     62,
@@ -11148,6 +11148,12 @@
     "Zwischen Zeit",
     "L",
     62,
+    ""
+   ],
+   [
+    "Borromäum (Kulturzentrum, Restaurant)",
+    "G",
+    63,
     ""
    ],
    [
@@ -11183,13 +11189,13 @@
    [
     "Sutter Begg Rookie Club",
     "L",
-    69,
+    68,
     "Spalenvorstadt 3"
    ],
    [
     "Bistrot Crescenda",
     "G",
-    70,
+    71,
     "Bundesstrasse 5"
    ],
    [
@@ -11217,14 +11223,14 @@
     ""
    ],
    [
-    "Schweizer Berufsverband der Pflegefachfrauen und Pflegefachmänner",
-    "D",
+    "Universal Mallorca Ferien",
+    "L",
     74,
     ""
    ],
    [
-    "Universal Mallorca Ferien",
-    "L",
+    "Schweizer Berufsverband der Pflegefachfrauen und Pflegefachmänner",
+    "D",
     75,
     ""
    ],
@@ -11321,7 +11327,7 @@
    [
     "Thai Food Kitchen 41",
     "G",
-    94,
+    95,
     "Kornhausgasse 10"
    ],
    [
@@ -11333,14 +11339,8 @@
    [
     "10' dieci",
     "G",
-    99,
-    "Spalenring 167"
-   ],
-   [
-    "Hair & Beauty Basel",
-    "L",
     100,
-    ""
+    "Spalenring 167"
    ]
   ],
   "ganze Strasse"
@@ -11359,7 +11359,7 @@
    [
     "Altes Spielzeug",
     "L",
-    7,
+    6,
     ""
    ],
    [
@@ -11375,27 +11375,27 @@
     ""
    ],
    [
-    "Basler Orthopädie René Ruepp AG",
-    "L",
-    10,
-    "Austrasse 109"
-   ],
-   [
-    "Diagonal",
-    "L",
-    10,
-    ""
-   ],
-   [
     "Salva",
     "H",
     10,
     ""
    ],
    [
+    "Basler Orthopädie René Ruepp AG",
+    "L",
+    11,
+    "Austrasse 109"
+   ],
+   [
+    "Diagonal",
+    "L",
+    11,
+    ""
+   ],
+   [
     "Tuk Tuk",
     "G",
-    11,
+    12,
     "Leimenstrasse 41"
    ],
    [
@@ -11459,6 +11459,12 @@
     ""
    ],
    [
+    "Nun Coiffure",
+    "L",
+    24,
+    ""
+   ],
+   [
     "Sophy's Grooming",
     "L",
     24,
@@ -11467,12 +11473,6 @@
    [
     "ICM Bau",
     "D",
-    25,
-    ""
-   ],
-   [
-    "Nun Coiffure",
-    "L",
     25,
     ""
    ],
@@ -11515,7 +11515,7 @@
    [
     "ALTIUS Swiss Sportmed Center",
     "M",
-    41,
+    42,
     "Rümelinbachweg 20A"
    ],
    [
@@ -11549,13 +11549,13 @@
     ""
    ],
    [
-    "Integrative Prähistorische und Naturwissenschaftliche Archäologie",
+    "Menini Immobilien",
     "D",
-    52,
+    51,
     ""
    ],
    [
-    "Menini Immobilien",
+    "Integrative Prähistorische und Naturwissenschaftliche Archäologie",
     "D",
     52,
     ""
@@ -11569,29 +11569,29 @@
    [
     "Tim Luternauer",
     "D",
-    53,
+    52,
     ""
    ],
    [
     "Büchler",
     "L",
-    54,
+    53,
     "Spalenring 140"
    ],
    [
     "Pro4S & Partner",
+    "D",
+    53,
+    ""
+   ],
+   [
+    "Drossa Pharm",
     "D",
     54,
     ""
    ],
    [
     "Zentrum für Jüdische Studien der Universität Basel",
-    "D",
-    54,
-    ""
-   ],
-   [
-    "Drossa Pharm",
     "D",
     55,
     ""
@@ -11633,8 +11633,8 @@
     ""
    ],
    [
-    "Borromäum (Kulturzentrum, Restaurant)",
-    "G",
+    "Anne-Frank-Fonds",
+    "D",
     62,
     ""
    ],
@@ -11657,14 +11657,14 @@
     ""
    ],
    [
-    "Anne-Frank-Fonds",
-    "D",
+    "Bachlette Paradiesli",
+    "L",
     63,
     ""
    ],
    [
-    "Bachlette Paradiesli",
-    "L",
+    "Borromäum (Kulturzentrum, Restaurant)",
+    "G",
     63,
     ""
    ],
@@ -11731,7 +11731,7 @@
    [
     "Schweizer Berufsverband der Pflegefachfrauen und Pflegefachmänner",
     "D",
-    74,
+    75,
     ""
    ],
    [
@@ -11859,12 +11859,6 @@
     "L",
     98,
     ""
-   ],
-   [
-    "Hair & Beauty Basel",
-    "L",
-    100,
-    ""
    ]
   ],
   "ganze Strasse"
@@ -11893,18 +11887,6 @@
     ""
    ],
    [
-    "Basler Orthopädie René Ruepp AG",
-    "L",
-    10,
-    "Austrasse 109"
-   ],
-   [
-    "Diagonal",
-    "L",
-    10,
-    ""
-   ],
-   [
     "Engel Schuhe",
     "L",
     10,
@@ -11923,22 +11905,34 @@
     ""
    ],
    [
-    "Schweizer Berufsverband der Pflegefachfrauen und Pflegefachmänner",
-    "D",
+    "Basler Orthopädie René Ruepp AG",
+    "L",
     11,
-    ""
+    "Austrasse 109"
    ],
    [
-    "Tuk Tuk",
-    "G",
+    "Diagonal",
+    "L",
     11,
-    "Leimenstrasse 41"
+    ""
    ],
    [
     "ICM Bau",
     "D",
     12,
     ""
+   ],
+   [
+    "Schweizer Berufsverband der Pflegefachfrauen und Pflegefachmänner",
+    "D",
+    12,
+    ""
+   ],
+   [
+    "Tuk Tuk",
+    "G",
+    12,
+    "Leimenstrasse 41"
    ],
    [
     "avec",
@@ -11989,14 +11983,14 @@
     ""
    ],
    [
-    "Hair & Beauty Basel",
-    "L",
-    19,
+    "Erziehungsdepartement des Kantons Basel-Stadt",
+    "D",
+    20,
     ""
    ],
    [
-    "Erziehungsdepartement des Kantons Basel-Stadt",
-    "D",
+    "Hair & Beauty Basel",
+    "L",
     20,
     ""
    ],
@@ -12019,21 +12013,21 @@
     ""
    ],
    [
+    "Nun Coiffure",
+    "L",
+    24,
+    ""
+   ],
+   [
     "Sophy's Grooming",
     "L",
     24,
     ""
    ],
    [
-    "Nun Coiffure",
-    "L",
-    25,
-    ""
-   ],
-   [
     "zum Roten Faden",
     "L",
-    30,
+    29,
     "Steinenring"
    ],
    [
@@ -12123,7 +12117,7 @@
    [
     "Büchler",
     "L",
-    54,
+    53,
     "Spalenring 140"
    ],
    [
@@ -12163,16 +12157,16 @@
     "Oberwilerstrasse 9"
    ],
    [
-    "Borromäum (Kulturzentrum, Restaurant)",
-    "G",
-    62,
-    ""
-   ],
-   [
     "Lory",
     "L",
-    63,
+    62,
     "Auf der Lyss 16"
+   ],
+   [
+    "Borromäum (Kulturzentrum, Restaurant)",
+    "G",
+    63,
+    ""
    ],
    [
     "Hair & Cut",
@@ -12213,7 +12207,7 @@
    [
     "Universal Mallorca Ferien",
     "L",
-    75,
+    74,
     ""
    ],
    [
@@ -12229,16 +12223,16 @@
     "Auf der Lyss 14"
    ],
    [
+    "coi deux",
+    "L",
+    79,
+    ""
+   ],
+   [
     "Gaugler",
     "L",
     80,
     "Allschwilerstrasse 11"
-   ],
-   [
-    "coi deux",
-    "L",
-    80,
-    ""
    ],
    [
     "BARBIER",
@@ -12265,16 +12259,22 @@
     ""
    ],
    [
-    "Kastanienhof",
-    "G",
-    95,
-    ""
-   ],
-   [
     "Momento",
     "M",
     95,
     "Rütlistrasse 51A"
+   ],
+   [
+    "Kastanienhof",
+    "G",
+    96,
+    ""
+   ],
+   [
+    "Antalya",
+    "G",
+    100,
+    "Leonhardsgraben 8"
    ]
   ],
   "ganze Strasse"
@@ -12729,7 +12729,7 @@
    [
     "Mum's Kitchen",
     "G",
-    32,
+    31,
     "Margarethenstrasse 45"
    ],
    [
@@ -12745,14 +12745,14 @@
     ""
    ],
    [
-    "TriColor Print & Werbetechnik",
-    "L",
-    56,
+    "synax",
+    "D",
+    55,
     ""
    ],
    [
-    "synax",
-    "D",
+    "TriColor Print & Werbetechnik",
+    "L",
     56,
     ""
    ],
@@ -12771,7 +12771,7 @@
    [
     "Indora",
     "D",
-    71,
+    70,
     ""
    ],
    [
@@ -12984,6 +12984,12 @@
     "G",
     34,
     "Rebgasse 12-14"
+   ],
+   [
+    "Mara Wunderkammer",
+    "G",
+    35,
+    ""
    ],
    [
     "Lidl",
@@ -14324,16 +14330,16 @@
     "Im Westfeld 1"
    ],
    [
+    "Cantilena Restaurant",
+    "G",
+    75,
+    "Im Westfeld 9"
+   ],
+   [
     "Markircher Praxis",
     "M",
     75,
     "Markircherstrasse 5"
-   ],
-   [
-    "Cantilena Restaurant",
-    "G",
-    76,
-    "Im Westfeld 9"
    ],
    [
     "Westfeld-Apotheke",
@@ -14426,13 +14432,13 @@
    [
     "'ekō",
     "L",
-    96,
+    95,
     "Rössligasse 18"
    ],
    [
     "Riehen Shop",
     "L",
-    98,
+    97,
     ""
    ]
   ],
@@ -14516,14 +14522,14 @@
     ""
    ],
    [
-    "Zahnarzt St. Johann",
-    "M",
-    32,
+    "Virtido",
+    "D",
+    33,
     ""
    ],
    [
-    "Virtido",
-    "D",
+    "Zahnarzt St. Johann",
+    "M",
     33,
     ""
    ],
@@ -14584,7 +14590,7 @@
    [
     "Geographisches Institut",
     "D",
-    42,
+    43,
     "Klingelbergstrasse 27"
    ],
    [
@@ -14684,16 +14690,16 @@
     ""
    ],
    [
-    "Matrix",
-    "L",
-    69,
-    ""
-   ],
-   [
     "Sri Veda",
     "G",
     69,
     "St. Johanns-Vorstadt 70"
+   ],
+   [
+    "Matrix",
+    "L",
+    70,
+    ""
    ],
    [
     "Wymann Architektur",
@@ -14702,15 +14708,15 @@
     ""
    ],
    [
-    "Centro USB",
-    "G",
+    "XAOS Collective",
+    "D",
     72,
     ""
    ],
    [
-    "XAOS Collective",
-    "D",
-    72,
+    "Centro USB",
+    "G",
+    73,
     ""
    ],
    [
@@ -14800,6 +14806,12 @@
     "Claragraben 101"
    ],
    [
+    "Mara Wunderkammer",
+    "G",
+    14,
+    ""
+   ],
+   [
     "Burger King",
     "G",
     17,
@@ -14832,7 +14844,7 @@
    [
     "k kiosk",
     "L",
-    28,
+    29,
     ""
    ],
    [
@@ -14956,6 +14968,12 @@
     "Webergasse 34"
    ],
    [
+    "Frankie Frankie",
+    "L",
+    69,
+    ""
+   ],
+   [
     "k kiosk",
     "L",
     69,
@@ -14966,12 +14984,6 @@
     "D",
     70,
     "Untere Rebgasse 7"
-   ],
-   [
-    "Frankie Frankie",
-    "L",
-    70,
-    ""
    ],
    [
     "Zebra",
@@ -15036,7 +15048,7 @@
    [
     "KADENT",
     "M",
-    90,
+    91,
     "Klybeckstrasse 20"
    ],
    [
@@ -15414,7 +15426,7 @@
    [
     "Pandarosa",
     "G",
-    23,
+    22,
     "Riehenring 79"
    ],
    [
@@ -15849,7 +15861,7 @@
    [
     "WIR Bank",
     "D",
-    14,
+    15,
     "Auberg 1"
    ],
    [
@@ -15859,21 +15871,21 @@
     ""
    ],
    [
+    "wedobike E-Bike Point",
+    "L",
+    27,
+    "Steinentorberg 3"
+   ],
+   [
     "Universal Mallorca Ferien",
     "L",
     28,
     ""
    ],
    [
-    "wedobike E-Bike Point",
-    "L",
-    28,
-    "Steinentorberg 3"
-   ],
-   [
     "Altes Spielzeug",
     "L",
-    34,
+    35,
     ""
    ],
    [
@@ -15891,7 +15903,7 @@
    [
     "WIR Bank",
     "D",
-    47,
+    46,
     "Rümelinbachweg 6"
    ],
    [
@@ -15931,16 +15943,16 @@
     ""
    ],
    [
-    "Osteria Little Italy",
-    "G",
-    74,
-    "Binningerstrasse 9"
-   ],
-   [
     "Hair by Dilo",
     "L",
     75,
     ""
+   ],
+   [
+    "Osteria Little Italy",
+    "G",
+    75,
+    "Binningerstrasse 9"
    ],
    [
     "BLT Heuwaage",
@@ -15975,13 +15987,13 @@
    [
     "Sushi Bar",
     "G",
-    84,
+    85,
     "Steinentorstrasse 33"
    ],
    [
     "Wagner",
     "L",
-    84,
+    85,
     ""
    ],
    [
@@ -15999,7 +16011,7 @@
    [
     "Emto",
     "L",
-    88,
+    89,
     ""
    ],
    [
@@ -16011,13 +16023,13 @@
    [
     "OT Drescher AG",
     "L",
-    95,
+    96,
     "Byfangweg 1a"
    ],
    [
     "Rein",
     "G",
-    95,
+    96,
     "Steinentorstrasse 25"
    ],
    [
@@ -16029,14 +16041,8 @@
    [
     "Ajlo's Hair & Beauty Salon",
     "L",
-    98,
+    99,
     ""
-   ],
-   [
-    "Molino",
-    "G",
-    100,
-    "Steinenvorstadt 71"
    ]
   ],
   "Abschnitt, ganze Strasse"
@@ -16290,7 +16296,7 @@
    [
     "Gerorge the Greek",
     "G",
-    16,
+    15,
     ""
    ],
    [
@@ -16302,7 +16308,7 @@
    [
     "Sutter Begg",
     "L",
-    19,
+    20,
     "Güterstrasse 204"
    ],
    [
@@ -16320,7 +16326,7 @@
    [
     "Negma",
     "L",
-    29,
+    28,
     "Tellplatz 2"
    ],
    [
@@ -16368,13 +16374,13 @@
    [
     "Pep",
     "L",
-    60,
+    59,
     ""
    ],
    [
     "Plato",
     "G",
-    63,
+    62,
     "Bruderholzstrasse 49"
    ],
    [
@@ -16428,7 +16434,7 @@
    [
     "Nerosa Kiosk & Lebensmittel",
     "L",
-    84,
+    83,
     "Bruderholzstrasse 28"
    ],
    [
@@ -16440,13 +16446,13 @@
    [
     "Knock on Wood",
     "G",
-    98,
+    97,
     "Bruderholzstrasse 39"
    ],
    [
     "Schweizerisches Rotes Kreuz Kanton Basel-Stadt",
     "D",
-    99,
+    98,
     "Bruderholzstrasse 20"
    ]
   ],
@@ -16728,7 +16734,7 @@
    [
     "Glutenfreie Köstlichkeiten",
     "G",
-    12,
+    11,
     "Aeussere Baselstrasse 255"
    ],
    [
@@ -16828,7 +16834,7 @@
    [
     "Just Family",
     "L",
-    10,
+    9,
     ""
    ],
    [
@@ -16856,12 +16862,6 @@
     "Bäumlihofstrasse 148"
    ],
    [
-    "Domino",
-    "G",
-    17,
-    "Bäumlihofstrasse 150"
-   ],
-   [
     "Bäumlihof Apotheke",
     "M",
     18,
@@ -16872,6 +16872,12 @@
     "L",
     18,
     "Bäumlihofstrasse 132/134"
+   ],
+   [
+    "Domino",
+    "G",
+    18,
+    "Bäumlihofstrasse 150"
    ],
    [
     "Bäumlihof",
